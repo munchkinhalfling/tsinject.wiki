@@ -1,0 +1,1 @@
+&copy; 2017 munchkinhalfling &lt;munchkin@rutins.com&gt;
