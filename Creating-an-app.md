@@ -29,4 +29,4 @@ var main = tsinject.resolve($doc => {
 });
 ```
 Whoa! What's this? `@inject`? `$doc`?  
-Cliffhanger alert! See you in the next page!
+Cliffhanger alert! See you in the [next page](https://github.com/munchkinhalfling/tsinject/wiki/What-does-all-this-mean%3F%3F%3F)!
